@@ -164,7 +164,7 @@ If included, you can explore the dashboard directly.
 
 ## 🧑‍💻 Author
 
-**Michael Okposo**
+**SACHIN SHARMA**
 
 *  Data Analyst
 * SQL | Power BI | Excel |Python
